@@ -1,0 +1,146 @@
+.pageContainer {
+    width: 80%;
+    max-width: 80%;
+    padding: 20px;
+    background-color: #1e1e1e;
+    color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: auto;   
+    min-height: 80vh;}
+
+.backIconPosition {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.title {
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.inputContainer {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.inputContainer input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+.inputContainer button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.inputContainer button:hover {
+    background-color: #0056b3;
+}
+
+.userList {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+}
+
+.userItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #ccc;
+}
+.buttonGroup {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start;
+}
+
+.buttonGroup button {
+    padding: 4px 8px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: 500;
+    display: flex;
+    transition: background-color 0.2s;
+}
+
+.buttonGroup button:first-child {
+    background-color: #ffc107;
+}
+
+.buttonGroup button:first-child:hover {
+    background-color: #e0a800;
+}
+
+.buttonGroup button:last-child {
+    background-color: #f44336;
+}
+
+.buttonGroup button:last-child:hover {
+    background-color: #d32f2f;
+}
+.actionsHeader {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.userTable td.buttonGroup {
+    display: flex;
+    justify-content: flex-start;  
+    gap: 20px;
+}
+.tableWrapper {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: auto;
+    max-height: 70vh;
+}
+
+.userTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.userTable th,
+.userTable td {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    text-align: left;
+    font-size: 16px;
+}
+
+.userTable th {
+    background-color: #2a2a2a;
+    font-weight: bold;
+}
+
+.userTable tr:hover {
+    background-color: #333;
+}

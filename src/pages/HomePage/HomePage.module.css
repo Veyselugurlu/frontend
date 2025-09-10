@@ -1,0 +1,61 @@
+.homepage {
+    position: relative;
+    min-height: 100vh;
+    max-width: 100vmax;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: #f4f6fa;
+    color: #1a1a1a;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    text-align: center;
+    margin-top: 5rem;
+}
+
+.title {
+    font-size: 2.5rem;
+    color: #a3cb3e;
+    margin-bottom: 2rem;
+}
+
+.buttons {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.btn {
+    padding: 0.8rem 2rem;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #57ac6c;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #054a2e;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 2rem;
+    }
+
+    .btn {
+        padding: 0.6rem 1.5rem;
+        font-size: 1rem;
+    }
+}
