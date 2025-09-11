@@ -21,7 +21,7 @@
 
 
 useEffect(() => {
-  axios.get<User[]>('https://webassignmentbackend.onrender.com/users')
+  axios.get<User[]>('https://webassignmentbackend-2.onrender.com/users')
 
     .then(res => setUsers(res.data))
     .catch((err: unknown) => {
@@ -35,7 +35,7 @@ useEffect(() => {
 
 
 const handleAdd = () => {
-   axios.post<User>('https://webassignmentbackend.onrender.com/users', newUser)   //ekleme
+   axios.post<User>('https://webassignmentbackend-2.onrender.com/users', newUser)   //ekleme
   .then(res => setUsers([...users, res.data]))
   .catch((err: unknown) => {
     if (err instanceof Error) {
@@ -48,7 +48,7 @@ const handleAdd = () => {
 
   const handleDelete = async (id: number) => {   
     try {
-      await axios.delete(`https://webassignmentbackend.onrender.com/users/${id}`);   //silme
+      await axios.delete(`https://webassignmentbackend-2.onrender.com/users/${id}`);   //silme
 
       setUsers(users.filter(user => user.id !== id));
       
@@ -63,7 +63,7 @@ const handleAdd = () => {
         if (!name) return;
 
         try {
-    await axios.put(`https://webassignmentbackend.onrender.com/users/${id}`, {    // edit
+    await axios.put(`https://webassignmentbackend-2.onrender.com/users/${id}`, {    // edit
       ...users.find(u => u.id === id),
       name
     });

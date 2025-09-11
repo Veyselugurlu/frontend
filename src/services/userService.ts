@@ -3,7 +3,7 @@ import { type User } from "../models/User";
 let users: User[] = []; 
 export const getUsers = async (): Promise<User[]> => {
   if (users.length === 0) {
-    const res = await fetch("https://jsonplaceholder.typicode.com/users");
+    const res = await fetch("https://webassignmentbackend-2.onrender.com/users");
     users = await res.json();
   }
   return users;

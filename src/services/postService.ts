@@ -1,6 +1,6 @@
 import type { Post } from "../models/Post";
 
-const API_URL = "http://localhost:3000/posts";
+const API_URL = "https://webassignmentbackend-2.onrender.com/posts";
 
 export const getPosts = async (): Promise<Post[]> => {
   const res = await fetch(API_URL);
