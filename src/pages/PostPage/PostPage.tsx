@@ -23,7 +23,7 @@ const PostsList: React.FC<PostsListProps> = ({ onBack }) => {
     body: '',
   });
 
-    const API_URL = 'http://localhost:3000';
+    const API_URL = 'https://webassignmentbackend.onrender.com';
 
   // Başlangıçta tüm postları alma
   useEffect(() => {
